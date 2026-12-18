@@ -1,4 +1,4 @@
-# ml_musle_memory
+# clinical_ml_plan
 
 1. Build ML engineering muscle memory.
 	• Learn PyTorch, experiment tracking (Weights & Biases / MLflow), and model serving (FastAPI, ONNX, Triton, or vLLM) rather than just Jupyter notebooks.
